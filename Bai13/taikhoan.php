@@ -44,7 +44,7 @@
             <td><?php echo $row['so_dien_thoai'] ?></td>
             <td>
                 <a href="#">Sửa</a>
-                <a class="xoa" href="index.php?trang=xoataikhoan&id=<?php echo $row['id'] ?>">Xóa</a>
+                <a class="capnhat" href="index.php?trang=capnhattaikhoan&id=<?php echo $row['id'] ?>">Cập nhật</a>
             </td>
         </tr>
         <?php 
