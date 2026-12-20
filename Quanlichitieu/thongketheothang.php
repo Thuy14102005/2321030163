@@ -63,7 +63,9 @@
 ?>
 
 <style>
-
+    body{
+        margin: 0px;
+    }
     .tieu-de-thong-ke {
         color: #126443;
         margin-bottom: 10px;
