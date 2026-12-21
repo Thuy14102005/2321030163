@@ -88,7 +88,7 @@
         Cập nhật tài khoản
     </a>
 
-    <form action="index.php?trang=xoataikhoan" method="POST" style="display: inline;"
+    <form action="index.php?trang=xoataikhoan" method="POST" 
         onsubmit="return confirm('Bạn có chắc chắn muốn xóa tài khoản không? Tất cả giao dịch của bạn cũng sẽ bị xóa!');">
 
         <button type="submit" class="nut-xoa-tai-khoan">
