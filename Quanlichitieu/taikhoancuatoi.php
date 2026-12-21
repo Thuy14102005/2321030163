@@ -49,6 +49,15 @@
         text-decoration: none;
         border-radius: 8px;
     }
+
+    .nut-xoa-tai-khoan {
+        display: inline-block;
+        background-color: #dc3545;
+        color: white;
+        padding: 12px 20px;
+        text-decoration: none;
+        border-radius: 8px;
+    }
 </style>
 
 <h1 class="tieu-de-tai-khoan">Tài khoản của tôi</h1>
@@ -78,5 +87,14 @@
     <a class="nut-cap-nhat" href="index.php?trang=capnhattaikhoan&id=<?php echo $idNguoiDung ?>">
         Cập nhật tài khoản
     </a>
+
+    <form action="index.php?trang=xoataikhoan" method="POST" style="display: inline;"
+        onsubmit="return confirm('Bạn có chắc chắn muốn xóa tài khoản không? Tất cả giao dịch của bạn cũng sẽ bị xóa!');">
+
+        <button type="submit" class="nut-xoa-tai-khoan">
+            Xóa tài khoản
+        </button>
+
+    </form>
 
 </div>
