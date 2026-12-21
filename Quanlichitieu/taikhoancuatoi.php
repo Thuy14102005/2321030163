@@ -51,7 +51,8 @@
     }
 
     .nut-xoa-tai-khoan {
-        display: inline-block;
+        display: flex;
+        justify-content: flex-end;
         background-color: #dc3545;
         color: white;
         padding: 12px 20px;
